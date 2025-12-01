@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mae Kyla's Personal Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">Deluz</div>
+      <ul class="nav-menu">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="home" class="hero">
+    <div class="hero-content">
+      <h1>Hi, I'm Mae Kyla Deluz</h1>
+      <p class="tagline">Web Developer | Problem Solver | Student</p>
+      <button class="cta-button" onclick="scrollToSection('contact')">Get in Touch</button>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="container">
+      <h2>About Me</h2>
+      <div class="about-content">
+        <div class="about-text">
+          <p>Hi! I'm a passionate student and developer with a love for coding and creating meaningful digital experiences. I enjoy solving complex problems and continuously learning new technologies.</p>
+          <p>With a background in HTML, CSS, JavaScript, and other programming languages, I'm committed to building responsive and user-friendly applications.</p>
+        </div>
+        <div class="about-stats">
+          <div class="stat">
+            <h3>10+</h3>
+            <p>Projects Completed</p>
+          </div>
+          <div class="stat">
+            <h3>1+</h3>
+            <p>Years Experience</p>
+          </div>
+          <div class="stat">
+            <h3>100%</h3>
+            <p>Dedication</p>
+          </div>
+        </div>
+        <div class="about-images">
+          <img src="pics/mvc.jpg" alt="Design Work - MVC" class="about-img" />
+          <img src="pics/bata.jpg" alt="Creative Process - Bata" class="about-img" />
+          <img src="pics/ugo.jpg" alt="Innovation - Ugo" class="about-img" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills">
+    <div class="container">
+      <h2>My Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Frontend</h3>
+          <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>Responsive Design</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Languages</h3>
+          <ul>
+            <li>Java</li>
+            <li>C#</li>
+            <li>Python</li>
+            <li>JavaScript</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Tools & Others</h3>
+          <ul>
+            <li>Git & GitHub</li>
+            <li>VS Code</li>
+            <li>Problem Solving</li>
+            <li>Research & Writing</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <div class="container">
+      <h2>My Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <img src="pics/download (6).jpg" alt="UI Design System" class="pics/download" />
+          <div class="project-content">
+            <h3>Modern UI Design System</h3>
+            <p>A comprehensive design system featuring reusable components, color palettes, and typography guidelines for cohesive digital experiences.</p>
+            <div class="project-tags">
+              <span class="tag">UI Design</span>
+              <span class="tag">Figma</span>
+              <span class="tag">Design System</span>
+            </div>
+            <button class="view-btn" onclick="alert('Project details coming soon!')">View Project</button>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img src="pics/design.jpg" alt="Brand Identity" class="project-image" />
+          <div class="project-content">
+            <h3>Brand Identity Design</h3>
+            <p>Complete brand identity package including logo design, color schemes, and visual guidelines for a modern tech startup.</p>
+            <div class="project-tags">
+              <span class="tag">Branding</span>
+              <span class="tag">Logo Design</span>
+              <span class="tag">Visual Identity</span>
+            </div>
+            <button class="view-btn" onclick="alert('Project details coming soon!')">View Project</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2>Get In Touch</h2>
+      <p class="contact-intro">Feel free to reach out! I'd love to hear from you.</p>
+      <form class="contact-form" id="contactForm">
+        <div class="form-group">
+          <input type="text" id="name" placeholder="Your Name" required />
+        </div>
+        <div class="form-group">
+          <input type="email" id="email" placeholder="Your Email" required />
+        </div>
+        <div class="form-group">
+          <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Send Message</button>
+      </form>
+      <div class="contact-links">
+        <a href="2501108420@student.buksu.edu.ph" class="contact-link">Email</a>
+        <a href="https://github.com" target="_blank" class="contact-link">GitHub</a>
+        <a href="https://www.facebook.com/share/17kzejLpFJ/" target="_blank" class="contact-link">Facebook</a>
+        <a href="https://www.instagram.com/mae_kylaaaaa?igsh=MXhranc5MTd3YWQzNw%3D%3D&utm_source=qr" target="_blank" class="contact-link">Instagram</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 Jessica's Portfolio. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
